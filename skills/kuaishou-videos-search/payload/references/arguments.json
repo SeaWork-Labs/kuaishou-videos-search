@@ -1,0 +1,35 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "keyword",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "",
+      "descriptionEn": "",
+      "example": "人工智能",
+      "schema": {
+        "type": "string",
+        "title": "搜索关键词/Search keyword"
+      }
+    },
+    {
+      "name": "pcursor",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "首次留空，翻页传上一页响应的 pcursor / Empty for first page, pass pcursor from previous response",
+      "descriptionEn": "首次留空，翻页传上一页响应的 pcursor / Empty for first page, pass pcursor from previous response",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "title": "分页游标/Pagination cursor",
+        "description": "首次留空，翻页传上一页响应的 pcursor / Empty for first page, pass pcursor from previous response",
+        "default": ""
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
